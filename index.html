@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Palette Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="toolbar">
+        <div>
+          <p class="eyebrow">Palette Lab</p>
+          <h1>Generate compact color systems</h1>
+        </div>
+        <div class="actions">
+          <input id="baseColor" type="color" value="#2f6f73" aria-label="Base color" />
+          <select id="mode" aria-label="Harmony mode">
+            <option value="analogous">Analogous</option>
+            <option value="triad">Triad</option>
+            <option value="mono">Mono</option>
+          </select>
+          <button id="generateBtn">Generate</button>
+          <button id="themeBtn">Preview dark</button>
+        </div>
+      </header>
+
+      <section id="palette" class="palette" aria-label="Generated palette"></section>
+
+      <section id="preview" class="preview">
+        <div>
+          <p class="eyebrow">Preview</p>
+          <h2>Checkout Summary</h2>
+          <p>Use the generated palette to test accents, surfaces, and readable text.</p>
+        </div>
+        <button>Confirm</button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
